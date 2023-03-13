@@ -1,10 +1,9 @@
-The goal of this page is to describe the makeup of the team(s) supporting the Sprig platform, and especially to give newcomers an idea of how they might participate alongside existing members.
+**Note**: If you want to work on issues from our [project board](https://github.com/orgs/hackclub/projects/32) (which contains approved work that we will definitely accept), please reach out to HQ staff via Slack or email to be added to the Community Platform Contributors so that you can self-assign issues.
 
 ### Core
+Hack Club HQ staff members who act as administrators of the project and provide structure and support to the community.
 
-**Description**: Hack Club HQ staff members who act as administrators of the project and provide structure and support to the community.
-
-**[Permissions](https://docs.github.com/en/organizations/managing-user-access-to-your-organizations-repositories/repository-roles-for-an-organization)**: Admin
+**Permissions**: [Admin](https://docs.github.com/en/organizations/managing-user-access-to-your-organizations-repositories/repository-roles-for-an-organization)
 
 * [Lexi](https://github.com/kognise) (Engineering)
 * [Graham](https://github.com/grymmy) (Engineering)
@@ -15,10 +14,9 @@ The goal of this page is to describe the makeup of the team(s) supporting the Sp
 ***
 
 ### Sprig App Reviewers
+Community members tasked with reviewing new and updated Sprig applications submitted by the community.
 
-**Description**: Community members tasked with reviewing new and updated Sprig applications submitted by the community.
-
-**[Permissions](https://docs.github.com/en/organizations/managing-user-access-to-your-organizations-repositories/repository-roles-for-an-organization)**: Write
+**Permissions**: [Write](https://docs.github.com/en/organizations/managing-user-access-to-your-organizations-repositories/repository-roles-for-an-organization)
 
 * [Lucas](https://github.com/LucasHT22)
 * [the456gamer](https://github.com/the456gamer)
@@ -29,12 +27,17 @@ The goal of this page is to describe the makeup of the team(s) supporting the Sp
 ***
 
 ### Community Platform Contributors
+These are community members who graciously contribute code in the form of PRs to fix issues in our work queue.
 
-**[Permissions](https://docs.github.com/en/organizations/managing-user-access-to-your-organizations-repositories/repository-roles-for-an-organization)**: Triage
+**Permissions**: [Triage](https://docs.github.com/en/organizations/managing-user-access-to-your-organizations-repositories/repository-roles-for-an-organization)
 
-**Description**: These are community members who graciously contribute code in the form of PRs to fix issues in our work queue.
 * [agentblack6000](https://github.com/agentblack6000)
+* This could be you!
 
 ***
 
 ### Testers
+
+**Permissions**: N/A (TBD)
+
+* This could be you!
