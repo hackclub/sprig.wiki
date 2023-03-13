@@ -2,4 +2,4 @@ Welcome to the home page of the Spriki, a catalogue of useful things relating to
 
 * [Team](Team)
 * [Runbooks](Runbooks)
-* Firmware
+* [Firmware](Firmware)
