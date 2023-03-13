@@ -2,7 +2,7 @@ NOTE - this runbook is still up for discussion and needs final sign-off from tea
 
 # Daily backlog management responsibilities:
 1. Ensure that all issues that you see on Slack, email, or otherwise are entered into github as issues (either by the original author, or by copy/pasting/creating new ones).
-1. Look at board
+1. Look at all untriaged issues on the [project board](https://github.com/orgs/hackclub/projects/32).
 1. Follow single-issue triage process below.
 
 # Managing a single issue
@@ -13,10 +13,10 @@ NOTE - this runbook is still up for discussion and needs final sign-off from tea
     * **tech debt** - Denotes an issue that was submitted by engineering relating to the health of the code of the project
 
 1. Look at the contents of the issue and ensure that there is what appears to be sufficient detail explaining the issue (enough information that people could understand/work on it).  Reach out to the issue reporter for clarification if needed.  If a reasonable amount of information cannot be retrieved on an issue, close the issue with a comment and stop here.
-1. Use your best judgment to assign a [complexity](https://github.com/hackclub/sprig/wiki/_new#complexity) to the issue, airing on the conservative side.  If the complexity is low, add the “good first issue” label.
+1. Use your best judgment to assign a [complexity](#complexity) to the issue, airing on the conservative side.  If the complexity is low, add the “good first issue” label.
 1. If this is a feature request, assign the issue to a member of the product team for approval and priority assignment.  If approval is denied, close the issue and stop here.
-1. If this is a bug do your best to estimate the [priority](https://github.com/hackclub/sprig/wiki/_new#priority) of the issue.  If it is not extremely obvious and requires a product opinion, assign the issue to the project lead for prioritization.
-1. If this is a tech debt issue and the issue is not already prioritized, get feedback from engineering as to what its [priority](https://github.com/hackclub/sprig/wiki/_new#priority) should be.
+1. If this is a bug do your best to estimate the [priority](#priority) of the issue.  If it is not extremely obvious and requires a product opinion, assign the issue to the project lead for prioritization.
+1. If this is a tech debt issue and the issue is not already prioritized, get feedback from engineering as to what its [priority](#priority) should be.
 1. Change status field (or drag the issue in project view) to the Work Queue
 
 # Definitions
