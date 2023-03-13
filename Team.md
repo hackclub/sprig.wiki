@@ -1,3 +1,5 @@
+The goal of this page is to describe the makeup of the team(s) supporting the Sprig platform, and especially to give newcomers an idea of how they might participate alongside existing members.
+
 ### Core
 
 **Description**: Hack Club HQ staff members who act as administrators of the project and provide structure and support to the community.
