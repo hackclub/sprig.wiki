@@ -1,0 +1,2 @@
+* Automated testing
+* Manual testing
