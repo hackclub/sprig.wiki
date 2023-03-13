@@ -30,7 +30,7 @@
 
 **[Permissions](https://docs.github.com/en/organizations/managing-user-access-to-your-organizations-repositories/repository-roles-for-an-organization)**: Triage
 
-**Description**: These are community members who graciously contribute code in the form of PRs to fix issues in our work queue, and are therefore armed with triage-level
+**Description**: These are community members who graciously contribute code in the form of PRs to fix issues in our work queue.
 * [agentblack6000](https://github.com/agentblack6000)
 
 ***
