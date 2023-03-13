@@ -10,7 +10,7 @@ Hack Club HQ staff members who act as administrators of the project and provide 
 * [Shane](https://github.com/shanecelis) (Firmware Engineering)
 * [Al](https://github.com/alhardwarehyde) (Project Management)
 * [Leo](https://github.com/leomcelroy) (Product / Engineering)
-* [Kara](https://github.com/karamassie) (Product / Comms)
+* [Kara](https://github.com/karamassie) (Product / Mgmt / Comms)
 
 ***
 
