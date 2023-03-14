@@ -4,3 +4,4 @@ A bunch of useful links relating to official and hacktastic Sprig firmware.
 * [Trowel](https://github.com/shanecelis/trowel) (rust)
 * [Doom](https://hackclub.slack.com/archives/C04Q86JFDEG) (attempt to port Doom to sprig)
 * [SD Card Loading](https://hackclub.slack.com/archives/C04T39YERHC) (load sprig data from SD)
+* [Spryg](https://github.com/DedFishy/Spryg) (MicroPython)
