@@ -6,3 +6,4 @@ A bunch of useful links relating to official and hacktastic Sprig firmware.
 * [SD Card Loading](https://hackclub.slack.com/archives/C04T39YERHC) (load sprig data from SD)
 * [Spryg](https://github.com/DedFishy/Spryg) (MicroPython)
 * [CircuitPython](https://circuitpython.org/board/hack_club_sprig/) (CircuitPython)
+* [hp-trolling](https://github.com/geschmit/hp-printer-trolling) (Hacking tool vs HP-based printers)
